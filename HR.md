@@ -3,10 +3,10 @@
 * *  --FNAME
 * *  --SURNAME
 * *  --DOB
-* * * * --EMAIL
-* * * * --PHONE
-* * * * --POSITION
-* * * * --DATE JOINED
+* *  --EMAIL
+* *  --PHONE
+* *  --POSITION
+* *  --DATE JOINED
 * -VIEW
 * -UPDATE
 * -DELETE
