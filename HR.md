@@ -1,13 +1,13 @@
 *  EMPLOYEE
-**  -CREATE EMLOYEE
-* * * * --FNAME
-* * * * --SURNAME
-* * * * --DOB
+*  -CREATE EMLOYEE
+* *  --FNAME
+* *  --SURNAME
+* *  --DOB
 * * * * --EMAIL
 * * * * --PHONE
 * * * * --POSITION
 * * * * --DATE JOINED
-** -VIEW
-** -UPDATE
-** -DELETE
-*TIMESHEET
+* -VIEW
+* -UPDATE
+* -DELETE
+* TIMESHEET
