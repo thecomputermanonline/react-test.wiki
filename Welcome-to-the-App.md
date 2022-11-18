@@ -13,6 +13,11 @@ FOR EXAMPLE:
 -Menu Manager
 -Dish Manager
 -Ingredients
+* REALESTATE
+-Properties
+-Requests
+-Seekers
+-owners
 * STOCK
 * EXPENSES
 * SUPPLY
